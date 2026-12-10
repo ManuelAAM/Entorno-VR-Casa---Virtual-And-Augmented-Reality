@@ -1,0 +1,41 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]serSettings/
+MemoryCaptures/
+Recordings/
+
+# Visual Studio / IDE files
+.vs/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Builds & OS files
+*.apk
+*.aab
+.DS_Store
+Thumbs.db
+
+# Cloned subfolder & loose root duplicates (already inside Assets/)
+Entorno-VR-Casa---Virtual-And-Augmented-Reality/
+Light Switch Sound Effect [gOLB0kWxJak].mp3
+Walk On Concrete - Sound Effect for editing (1).mp3
+textura_casa_piedra.jpg
